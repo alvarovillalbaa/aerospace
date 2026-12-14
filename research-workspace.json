@@ -1,0 +1,312 @@
+{
+  "schema_version": 1,
+  "field": "aerospace",
+  "release": "field-studies-v1",
+  "projects": [
+    {
+      "repository": "sensing-aircraft",
+      "id": "AE-01",
+      "commit": "85eb5f7d2175eb4368abb3a9f48c82a71488a020",
+      "reviews": [
+        "https://github.com/alvarovillalbaa/sensing-aircraft/pull/2"
+      ],
+      "studies": [],
+      "artifacts": {
+        "AGENTS.md": "84f5e0b60bd8f15f1610ee712f652497b9de947707eaf5bff158ba529bd17c73",
+        "docs/results/2026/12-03/strip-burst-loss-findings.md": "3b2a45d7eac1ac505c2c3fdf586a877f7f2a7bdb42b74c31bb20f9d94677c1ad",
+        "docs/results/2026/12-03/strip-burst-loss-verification.json": "128573d53b19282adeb8c0d66dbe38ef9c88189082d36bbf7b2379c0e82b5ab2",
+        "successors/strip-burst-loss-v1/freeze.json": "410eacb837661f6aa4de73e4e6f88adf21648c1553beb39de69efaa37704d970",
+        "successors/strip-burst-loss-v1/protocol.json": "3369a87ff5a389f501fa2564b8a4988c29bb54044b10242b36bad5fe90227925",
+        "successors/strip-burst-loss-v1/results/first-attempt.json": "5590f901d3d08fcfe012cc616c3186cf97453d7a257ddbfb34d3b3e031ff2cdf",
+        "successors/strip-burst-loss-v1/results/study.json": "6b1b4f77b005eb498982156a01a41253b251d0934686ef40db459f6c1f3c3ebb"
+      },
+      "checks": []
+    },
+    {
+      "repository": "civilian-air-taxi",
+      "id": "AE-02",
+      "commit": "5c47fa70ace5b2d132e08785e7b3279a19233eec",
+      "reviews": [
+        "https://github.com/alvarovillalbaa/civilian-air-taxi/pull/2",
+        "https://github.com/alvarovillalbaa/civilian-air-taxi/pull/3"
+      ],
+      "studies": [
+        "AE-02"
+      ],
+      "artifacts": {
+        "architectures/catalog.json": "a6ee2f72116f71a4d9f44dc32a4a63671a49e004d35d72b258cd9929264d29b1",
+        "examples/mission.json": "64122c102bdf2510f1e19cd7a4130c266e39457fc8f4f8ebedd173ba976a96c9",
+        "src/civilian_air_taxi/__init__.py": "e966c374b3f70ca822949df59414b887aa8a00356bfcab5655087b532722cd4d",
+        "src/civilian_air_taxi/model.py": "f3bd6485fcdc88430fe4e47ad0281fac6b7251d963c3d184138f124781e485b1",
+        "studies/AE-02/README.md": "a48d3e0d2e391594dc0ba4fcf79a66bd2326f3dff797f71278fd5c4560f3e13a",
+        "studies/AE-02/protocol.json": "0d5865ee98f1dca9185d9b73d04726ae4dcaa74082d4142a18abadf8316cd09a",
+        "studies/AE-02/result.json": "992e1634cc38802a01c42666a67625fe2383d56a2db4385c24cf333f2631233a",
+        "studies/AE-02/run.py": "443bc7d635382643dadda61c970794d814404a94b22cf939538ec8835170aec5"
+      },
+      "checks": [
+        {
+          "script": "studies/AE-02/run.py",
+          "args": [
+            "--verify"
+          ]
+        }
+      ]
+    },
+    {
+      "repository": "propulsion-architectures",
+      "id": "AE-03",
+      "commit": "e7d6d28f366f4b00446ae2bbd88fcced476b87f3",
+      "reviews": [
+        "https://github.com/alvarovillalbaa/propulsion-architectures/pull/2",
+        "https://github.com/alvarovillalbaa/propulsion-architectures/pull/3"
+      ],
+      "studies": [
+        "AE-03-E",
+        "AE-03-H2"
+      ],
+      "artifacts": {
+        "component_cards/battery.json": "f6fcf93de465392f0d4f0c00f47a66b896a7747e88a98dbe684d6af8b06ae5f4",
+        "component_cards/conventional.json": "9692ff1970eab0a63717f9dfbda10540f4c28c5a15dc2fe2c09d4821aa49d26e",
+        "component_cards/hydrogen_combustion.json": "8a5ed364e0635e33ce132708c3066dac47e9b686682ad2d3dfb4876e40bee5cc",
+        "component_cards/hydrogen_fc.json": "ab7edbd177718417773d2549911e6d63171e2c6bded598bd4886af1f617f90de",
+        "component_cards/saf.json": "c82a33a26522183dbf21fd8a4176c69ef00f112887420e5624ff0a948a3dff91",
+        "reference_missions/light.json": "6d1647cd63f35907b15423051b14afbdb9e352c538f77099581f2c4a35b805c0",
+        "reference_missions/regional.json": "32755e885bb03b72d9ca37235315a7d2aead03669d37e56e4f734a6c2ddfec51",
+        "src/propulsion_architectures/__init__.py": "b54c23450b8b57f0e6acf50950d00178ce2706f4b319b737f50e9fafbe38d723",
+        "src/propulsion_architectures/model.py": "3c39f179b797551acdca998a048a5ee07edcc1a5ecbc5b97997b8ab10437eb75",
+        "studies/AE-03-E/README.md": "4259bd52f39955f8b309f9ee20b5411b98c9528c83dbe72f8843d77213d93ce9",
+        "studies/AE-03-E/protocol.json": "c7d1bfac3be09b59c223a5ac4d3c986719b568c88423c9ebb7436784727aa104",
+        "studies/AE-03-E/result.json": "7c429c3bda5bbd68526a0ff99c2f4fc518155df636acc3c78dd7a000c95449e9",
+        "studies/AE-03-E/run.py": "f539929c85b6ac992e6262748699e78e51b5cda767cde5b32b5dd69fb10aa25e",
+        "studies/AE-03-E/threshold-protocol.json": "802a9f48524ad6fac71f1705bbdf6ed2793fdabd0adba560a277d92b53d65afd",
+        "studies/AE-03-E/threshold-result.json": "68b51d5cc264ee295eda6193ea0f07cc4b22ce258ab128f082383fa400d4ca9f",
+        "studies/AE-03-E/threshold.py": "03918af02ad0434820fddafe48161a257564f552d80eb282870acd6973f9fead",
+        "studies/AE-03-H2/README.md": "71f2800a18fdcc5d8c61f6ec12e370058e5bd01b72c3e5ee8d0f3551d90e2837",
+        "studies/AE-03-H2/protocol.json": "645ef3aef732ae7d375d3e246ace787b4958081b7b6c419bbb54c9d995427b50",
+        "studies/AE-03-H2/result.json": "41578637d9c765562a2867c469a6ee1648a84cd4a9eeee974bcfd9a580952d60",
+        "studies/AE-03-H2/run.py": "f539929c85b6ac992e6262748699e78e51b5cda767cde5b32b5dd69fb10aa25e",
+        "studies/matched_missions.py": "f073d8909b9756188d4c48987e7aa50e306b52e95b76f05d2fa51a5633a7a83c",
+        "studies/saf-comparators.json": "c2b718a26c525a905c5336f280fd503df74d1c9d6781136ca3308d094e894dc4"
+      },
+      "checks": [
+        {
+          "script": "studies/AE-03-E/run.py",
+          "args": [
+            "--verify"
+          ]
+        },
+        {
+          "script": "studies/AE-03-H2/run.py",
+          "args": [
+            "--verify"
+          ]
+        },
+        {
+          "script": "studies/AE-03-E/threshold.py",
+          "args": [
+            "--verify"
+          ]
+        }
+      ]
+    },
+    {
+      "repository": "drone-coordination",
+      "id": "AE-04",
+      "commit": "7218d69bd335f139220333175442b608397cb818",
+      "reviews": [
+        "https://github.com/alvarovillalbaa/drone-coordination/pull/2"
+      ],
+      "studies": [],
+      "artifacts": {
+        "AGENTS.md": "1c8d4dbb6b496b9e0ce1051dcb20dcd306edd9387c00e35f088f5d54e9973dd1",
+        "docs/results/2026/11-21/incoming-travel-findings.md": "0532d9db24a9666164cdbe682ccd343958d3bd5d24c4f0905f75fb4ea2b5d790",
+        "successors/incoming-travel-v1/README.md": "ba627eab675468578c710ac936c8c448f8df7bea052af13ba49a55cb032e55b9",
+        "successors/incoming-travel-v1/results/audit.json": "3c099d17f24588d09c1135892fce38a82580913212c45c1af52e5e47dd4937c3",
+        "successors/incoming-travel-v1/results/study.json": "d96cc6f30d3facf6b2be43f7e714e71172ab006fdbd2ef1aab2845a29e634963",
+        "successors/task-cardinality-v1/README.md": "2e7d3a04abef874cd35bfa4309a01ae766a558e7bd8d0a1810f6a3f8315488d1"
+      },
+      "checks": []
+    },
+    {
+      "repository": "propulsion-durability",
+      "id": "AE-05",
+      "commit": "319823465bda50009c187b303f8711c581042721",
+      "reviews": [
+        "https://github.com/alvarovillalbaa/propulsion-durability/pull/2"
+      ],
+      "studies": [],
+      "artifacts": {
+        "AGENTS.md": "95f7434c4c47103025b20e996f1793f3c29403fc81130c71643ea130a1c66603",
+        "docs/results/2026/12-04/gfrp-front-transverse-scale-findings.md": "fe472fb3bf3c8b6ffd0c10e2df798d6aace42f69799625b0992ed512bfabad52",
+        "docs/results/2026/12-04/gfrp-front-transverse-scale-verification.json": "1c6e9afe879ef18e53734cf16ddc1305bc2ae267c0d6dbb3d341d151aca86dcb",
+        "successors/gfrp-front-transverse-scale-v1/README.md": "204370108b72058572848ecc323f29246b19f73695b6b0250ddf23b582890625",
+        "successors/gfrp-front-transverse-scale-v1/freeze.json": "49d236125694ca911dbdafd7c33225040632234221ad571a4efae1b0f302494d",
+        "successors/gfrp-front-transverse-scale-v1/protocol.json": "5c745551f1e12dff5c4120f3a96f612ce960c7b255a6465a204949d89d55a691",
+        "successors/gfrp-front-transverse-scale-v1/results/first-attempt.json": "a5afc426b7cf29fd676383e684cb6e176ce30738e2517d043d1b9abbfe85a40c"
+      },
+      "checks": []
+    },
+    {
+      "repository": "coupled-flight-validation",
+      "id": "AE-06",
+      "commit": "ed90e8c31b2f6b723423547ed22479ab32c88649",
+      "reviews": [
+        "https://github.com/alvarovillalbaa/coupled-flight-validation/pull/2",
+        "https://github.com/alvarovillalbaa/coupled-flight-validation/pull/3"
+      ],
+      "studies": [
+        "AE-06"
+      ],
+      "artifacts": {
+        "studies/AE-06/README.md": "f824a5edc78c3d7ef0843341a8282d4827f28825fbab1125007865280cee9337",
+        "studies/AE-06/export.py": "db37e44599382e01c4028c9ff0c596fbef68fce0454c9a7a2abf0748c502d4bc",
+        "studies/AE-06/portable.json": "bf5743c79549c67e2f73a072eb536e0965584e7229eb3c60f7b475ebda8a5190",
+        "studies/AE-06/protocol.json": "c997b0a509b33502bf6679aacb2c563bc0cb27bd9f451a5216d0575039b7dc8f",
+        "studies/AE-06/result.json": "a1f17a18e72216abfaaee7f56f04f2372a7f45605fd8b3ea35b34fb670b9fd5a",
+        "studies/AE-06/run.py": "05bc11ba8c66658c99fbe452e1f3dcaea19527b3708be907fd8702c9416dbfce",
+        "studies/AE-06/test_replay.py": "b98788f7017331eadcfe2a13a20f9cb11ecfead39c1903fcbf50f652193deacf"
+      },
+      "checks": [
+        {
+          "script": "studies/AE-06/run.py",
+          "args": [
+            "--verify"
+          ]
+        },
+        {
+          "script": "studies/AE-06/test_replay.py",
+          "args": []
+        }
+      ]
+    },
+    {
+      "repository": "reflight-inspection",
+      "id": "AE-07",
+      "commit": "5bd8a5e4edab0c2dd73d2744e126941febb6e986",
+      "reviews": [
+        "https://github.com/alvarovillalbaa/reflight-inspection/pull/2"
+      ],
+      "studies": [],
+      "artifacts": {
+        "AGENTS.md": "ff1a067c8d24e149415de508f01ffcbb33823568c7a0030d15cae00889ff4fe8",
+        "docs/results/2026/12-04/pod-affine-reference-drift-findings.md": "2f64d17de530335859bdf81939a6c511cb3a6fa0c2a64b369b4e6539a235258f",
+        "docs/results/2026/12-04/pod-affine-reference-drift-verification.json": "ff4578ebd37986d23662c1d9616a5fad37f95890dabe8ea8dff8a95219237ab7",
+        "successors/pod-affine-reference-drift-v1/README.md": "3d11f249317fc071ad97cc2cfe000705d6c3511a4c055ac459e9d8bd0478f6a0",
+        "successors/pod-affine-reference-drift-v1/freeze.json": "9e5c01d6b3dd11c4be47d8e62579071f9076175c49db206e18805bb554efe6e0",
+        "successors/pod-affine-reference-drift-v1/protocol.json": "5ad7984d910d55945dcb2e070acb0a5f9085688479f18aff9b43170b2a514a7d",
+        "successors/pod-affine-reference-drift-v1/results/first-attempt.json": "a87cecda1325012407b20b7e6bfc185a661a88bac9a1d9ba25bcfb20e98c4ea6"
+      },
+      "checks": []
+    },
+    {
+      "repository": "propellant-management",
+      "id": "AE-08",
+      "commit": "42caa7129acb48b06fe0860a7ae06aad693e540d",
+      "reviews": [
+        "https://github.com/alvarovillalbaa/propellant-management/pull/3"
+      ],
+      "studies": [],
+      "artifacts": {
+        "AGENTS.md": "f64b9de1292a3220be78b054c0202fe35626f95b6c34be509c8e47c26a7b88d8",
+        "docs/results/2026/11-22/frictional-closure-analysis.json": "d37764d0cd7627acd0b257f5cf6a864bcd80122214b3b99a15508058e299b2a2",
+        "docs/results/2026/11-22/frictional-closure-findings.md": "058695e3dedf0b98056ec65ce90b8549787a2ddd41ca8e44e2842d513fdd0bf6",
+        "successors/frictional-closure-v1/README.md": "d7d11011049adf315ea4c8a3177ab66258c0d5cc81fb35c5433c518a64530c14",
+        "successors/frictional-closure-v1/results/audit.json": "083ed3bcabc09e0c8af073919c5978d838a8bc56dfe6d77f79961fb56197ff2a"
+      },
+      "checks": []
+    },
+    {
+      "repository": "aviation-biofuels",
+      "id": "AE-09",
+      "commit": "bbd830f9afc035dc09ae32fe38e1458bf2017019",
+      "reviews": [
+        "https://github.com/alvarovillalbaa/aviation-biofuels/pull/1"
+      ],
+      "studies": [
+        "AE-09"
+      ],
+      "artifacts": {
+        "studies/AE-09/README.md": "7940f991865da798374ac7772aaf9e56c029858cd9b918fa8e51c3cc73fea7cd",
+        "studies/AE-09/blend-protocol.json": "4c6ed4454b8d998933bc2cdda6e92a367fc2e859e95a468996e3908a92d92db9",
+        "studies/AE-09/blend-result.json": "089018fc1486cf6ef480c21dc12067ad95f69718c35b4b397ad4acecd22cf3d7",
+        "studies/AE-09/blend.py": "40f354bb64f63adf38235dee84ff751c18dbcfe550fb7a7e280e8389d83cba8b",
+        "studies/AE-09/protocol.json": "2e56bee11bacf3d2d0a3a059ced6e1defa2825dac0de3cb8217bfda295f3f7a5",
+        "studies/AE-09/result.json": "4525e4cd28edea2189db7aa3a3469e637108ba0dc4f96184271a144659026b54",
+        "studies/AE-09/run.py": "254df3c5bdc85aa6c17312fb8cc2a2b58e592355de227059321a489fd7f6f370"
+      },
+      "checks": [
+        {
+          "script": "studies/AE-09/run.py",
+          "args": [
+            "--verify"
+          ]
+        },
+        {
+          "script": "studies/AE-09/blend.py",
+          "args": [
+            "--verify"
+          ]
+        }
+      ]
+    },
+    {
+      "repository": "commercial-airframes",
+      "id": "AE-10",
+      "commit": "c47209425d49dd44c84a8f72e86934035c895e1b",
+      "reviews": [
+        "https://github.com/alvarovillalbaa/commercial-airframes/pull/1"
+      ],
+      "studies": [
+        "AE-10"
+      ],
+      "artifacts": {
+        "studies/AE-10/README.md": "f6ecd5c9dc81f7318512fa88a800197796f5f408d3552e9fcedbe6021133e34e",
+        "studies/AE-10/protocol.json": "aac8cd81a679fd476df542e420a37fe513e84e9fc2b0e6c8449a6cb2b760576e",
+        "studies/AE-10/result.json": "801214b2b5b4597f9b1e8dbf271a53d86521196b503bec1502f1d3467390b834",
+        "studies/AE-10/run.py": "79a8f0232a6b64488989afdf785c9a273a90198aa1ff62a3479d6895031bba8f"
+      },
+      "checks": [
+        {
+          "script": "studies/AE-10/run.py",
+          "args": [
+            "--verify"
+          ]
+        }
+      ]
+    },
+    {
+      "repository": "airborne-hazards",
+      "id": "AE-11",
+      "commit": "34504da3682a04b62b490dc02f2dd4f4339c1dab",
+      "reviews": [
+        "https://github.com/alvarovillalbaa/airborne-hazards/pull/1"
+      ],
+      "studies": [
+        "AE-11"
+      ],
+      "artifacts": {
+        "studies/AE-11/README.md": "bc929e92ce12901642b2c5096b8221c8017f6b5db86f6186752c39c4e30f5a36",
+        "studies/AE-11/protocol.json": "7d7f15b596d899f84bf04ad0c104f1411a15c95e7e93ac8a40a794e7b618688a",
+        "studies/AE-11/result.json": "5c031e2e131cd9982d5a5bd666da79c2ab86f45dfe36c74af60d57126b3acacf",
+        "studies/AE-11/run.py": "840be5214733cddd60a7f6377c42ae6b66c70d005d4514c635829048da116035"
+      },
+      "checks": [
+        {
+          "script": "studies/AE-11/run.py",
+          "args": [
+            "--verify"
+          ]
+        }
+      ]
+    }
+  ],
+  "evaluation": [
+    {
+      "script": "evaluation/transfer.py",
+      "args": [],
+      "artifacts": {
+        "evaluation/transfer.py": "30004c2f830e5557e45d46bab4b924a033c1ef32c516a19740aac2d158123708"
+      }
+    }
+  ]
+}
