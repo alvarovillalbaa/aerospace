@@ -10,7 +10,7 @@ The propulsion comparison consumes AE-09 fuel properties from the initial grid. 
 
 Fixed installation assumptions omit the mass and drag of a larger envelope. Safety and airport infrastructure require separate evidence. Compare certified tank-system masses, storage losses and payload on matched missions.
 
-[Report](https://github.com/alvarovillalbaa/propulsion-architectures/blob/e7d6d28f366f4b00446ae2bbd88fcced476b87f3/studies/AE-03-H2/README.md) · [PR](https://github.com/alvarovillalbaa/propulsion-architectures/pull/3)
+[Report](https://github.com/alvarovillalbaa/propulsion-architectures/blob/6861bfcd4b4949b99772607d78bbbdd710474b85/studies/AE-03-H2/README.md) · [PR](https://github.com/alvarovillalbaa/propulsion-architectures/pull/3)
 
 ## AE-03-E · Battery and drive mass
 
@@ -18,7 +18,7 @@ Fixed installation assumptions omit the mass and drag of a larger envelope. Safe
 
 The calculation uses assumed usable energy and installation mass limits. Recheck the range boundary with reserve, pack cooling and aging tied to discharge power.
 
-[Report](https://github.com/alvarovillalbaa/propulsion-architectures/blob/e7d6d28f366f4b00446ae2bbd88fcced476b87f3/studies/AE-03-E/README.md) · [PR](https://github.com/alvarovillalbaa/propulsion-architectures/pull/3)
+[Report](https://github.com/alvarovillalbaa/propulsion-architectures/blob/6861bfcd4b4949b99772607d78bbbdd710474b85/studies/AE-03-E/README.md) · [PR](https://github.com/alvarovillalbaa/propulsion-architectures/pull/3)
 
 ## AE-09 · Aviation biofuel blends
 
@@ -58,4 +58,4 @@ Encounter samples are enriched. Reporting rates and synthetic scores cannot esta
 
 An alternative implementation with shared physical assumptions. This is a supporting check. Charge larger tanks for structure and drag and repeat the mass closure.
 
-[Report](https://github.com/alvarovillalbaa/coupled-flight-validation/blob/ed90e8c31b2f6b723423547ed22479ab32c88649/studies/AE-06/README.md) · [PR](https://github.com/alvarovillalbaa/coupled-flight-validation/pull/3)
+[Report](https://github.com/alvarovillalbaa/coupled-flight-validation/blob/a7ea89c659d46346426267dac6348cf392ab798e/studies/AE-06/README.md) · [PR](https://github.com/alvarovillalbaa/coupled-flight-validation/pull/3)

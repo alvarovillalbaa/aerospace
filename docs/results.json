@@ -12,7 +12,7 @@
       "next": "Compare certified tank-system masses, storage losses and payload on matched missions.",
       "field": "aerospace",
       "links": {
-        "Report": "https://github.com/alvarovillalbaa/propulsion-architectures/blob/e7d6d28f366f4b00446ae2bbd88fcced476b87f3/studies/AE-03-H2/README.md",
+        "Report": "https://github.com/alvarovillalbaa/propulsion-architectures/blob/6861bfcd4b4949b99772607d78bbbdd710474b85/studies/AE-03-H2/README.md",
         "PR": "https://github.com/alvarovillalbaa/propulsion-architectures/pull/3"
       }
     },
@@ -26,7 +26,7 @@
       "next": "Recheck the range boundary with reserve, pack cooling and aging tied to discharge power.",
       "field": "aerospace",
       "links": {
-        "Report": "https://github.com/alvarovillalbaa/propulsion-architectures/blob/e7d6d28f366f4b00446ae2bbd88fcced476b87f3/studies/AE-03-E/README.md",
+        "Report": "https://github.com/alvarovillalbaa/propulsion-architectures/blob/6861bfcd4b4949b99772607d78bbbdd710474b85/studies/AE-03-E/README.md",
         "PR": "https://github.com/alvarovillalbaa/propulsion-architectures/pull/3"
       }
     },
@@ -96,7 +96,7 @@
       "next": "Charge larger tanks for structure and drag and repeat the mass closure.",
       "field": "aerospace",
       "links": {
-        "Report": "https://github.com/alvarovillalbaa/coupled-flight-validation/blob/ed90e8c31b2f6b723423547ed22479ab32c88649/studies/AE-06/README.md",
+        "Report": "https://github.com/alvarovillalbaa/coupled-flight-validation/blob/a7ea89c659d46346426267dac6348cf392ab798e/studies/AE-06/README.md",
         "PR": "https://github.com/alvarovillalbaa/coupled-flight-validation/pull/3"
       }
     }

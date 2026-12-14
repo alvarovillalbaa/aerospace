@@ -55,7 +55,7 @@
     {
       "repository": "propulsion-architectures",
       "id": "AE-03",
-      "commit": "e7d6d28f366f4b00446ae2bbd88fcced476b87f3",
+      "commit": "6861bfcd4b4949b99772607d78bbbdd710474b85",
       "reviews": [
         "https://github.com/alvarovillalbaa/propulsion-architectures/pull/2",
         "https://github.com/alvarovillalbaa/propulsion-architectures/pull/3"
@@ -112,7 +112,7 @@
     {
       "repository": "drone-coordination",
       "id": "AE-04",
-      "commit": "7218d69bd335f139220333175442b608397cb818",
+      "commit": "ad7493088ad93380126262fb0ad06eca44d207ac",
       "reviews": [
         "https://github.com/alvarovillalbaa/drone-coordination/pull/2"
       ],
@@ -149,7 +149,7 @@
     {
       "repository": "coupled-flight-validation",
       "id": "AE-06",
-      "commit": "ed90e8c31b2f6b723423547ed22479ab32c88649",
+      "commit": "a7ea89c659d46346426267dac6348cf392ab798e",
       "reviews": [
         "https://github.com/alvarovillalbaa/coupled-flight-validation/pull/2",
         "https://github.com/alvarovillalbaa/coupled-flight-validation/pull/3"
@@ -201,7 +201,7 @@
     {
       "repository": "propellant-management",
       "id": "AE-08",
-      "commit": "42caa7129acb48b06fe0860a7ae06aad693e540d",
+      "commit": "e89b73101297624cc6d6c1f1bf8ec21996ef69d4",
       "reviews": [
         "https://github.com/alvarovillalbaa/propellant-management/pull/3"
       ],
