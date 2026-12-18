@@ -1,0 +1,119 @@
+{
+  "title": "Aerospace",
+  "intro": "Installation volume mattered for some jet missions. On shaft profiles, the mass budget remained binding. Aircraft geometry and usable pack energy deserve separate sensitivity tests.",
+  "records": [
+    {
+      "id": "AE-03-H2",
+      "title": "Hydrogen installation limits",
+      "value": "0 / 4",
+      "unit": "failed shaft cases recovered by extra space",
+      "finding": "A 50% volume allowance alone failed to restore the four combustion cases. Mass constraints still mattered. The commercial jet calculation reached a different conclusion on some routes.",
+      "limit": "Fixed installation assumptions omit the mass and drag of a larger envelope. Safety and airport infrastructure require separate evidence.",
+      "next": "Compare certified tank-system masses, storage losses and payload on matched missions.",
+      "field": "aerospace",
+      "links": {
+        "Report": "https://github.com/alvarovillalbaa/propulsion-architectures/blob/6861bfcd4b4949b99772607d78bbbdd710474b85/studies/AE-03-H2/README.md",
+        "PR": "https://github.com/alvarovillalbaa/propulsion-architectures/pull/3"
+      }
+    },
+    {
+      "id": "AE-03-E",
+      "title": "Battery and drive mass",
+      "value": "4 / 12",
+      "unit": "missions recovered by doubling specific energy",
+      "finding": "Doubling drive power per kilogram alone recovered zero missions at 250 Wh/kg. A finer threshold search still found benefits from lighter drives, especially on regional profiles.",
+      "limit": "The calculation uses assumed usable energy and installation mass limits.",
+      "next": "Recheck the range boundary with reserve, pack cooling and aging tied to discharge power.",
+      "field": "aerospace",
+      "links": {
+        "Report": "https://github.com/alvarovillalbaa/propulsion-architectures/blob/6861bfcd4b4949b99772607d78bbbdd710474b85/studies/AE-03-E/README.md",
+        "PR": "https://github.com/alvarovillalbaa/propulsion-architectures/pull/3"
+      }
+    },
+    {
+      "id": "AE-09",
+      "title": "Aviation biofuel blends",
+      "value": "24.13%",
+      "unit": "modeled lifecycle reduction",
+      "finding": "The finer search favored 29.18% used-cooking-oil HEFA by volume at equal delivered energy. The coarse ranking changed with blend resolution and can change again with price.",
+      "limit": "A constrained feedstock and cost scenario. No universal fuel winner or engine approval follows.",
+      "next": "Test geographically matched supply, price and lifecycle uncertainty together.",
+      "field": "aerospace",
+      "links": {
+        "Report": "https://github.com/alvarovillalbaa/aviation-biofuels/blob/bbd830f9afc035dc09ae32fe38e1458bf2017019/studies/AE-09/README.md",
+        "PR": "https://github.com/alvarovillalbaa/aviation-biofuels/pull/1"
+      }
+    },
+    {
+      "id": "AE-10",
+      "title": "Commercial airframe choices",
+      "value": "11 / 12",
+      "unit": "blended-body comparisons clearing 5%",
+      "finding": "The slender wing cleared the same energy threshold in four matched kerosene cases. Increasing installed mass eroded the blended advantage in the independent check.",
+      "limit": "Concept-level mass and drag assumptions omit airport fit, evacuation, full trim and certification.",
+      "next": "Trade measured drag against installed structure and cabin constraints at fixed payload.",
+      "field": "aerospace",
+      "links": {
+        "Report": "https://github.com/alvarovillalbaa/commercial-airframes/blob/c47209425d49dd44c84a8f72e86934035c895e1b/studies/AE-10/README.md",
+        "PR": "https://github.com/alvarovillalbaa/commercial-airframes/pull/1"
+      }
+    },
+    {
+      "id": "AE-02",
+      "title": "Urban air taxi service",
+      "value": "18 / 45",
+      "unit": "stress-case service slots retained",
+      "finding": "Choosing the larger worst-case energy margin retained three more slots than selecting for nominal energy alone. Every selected concept missed at least one stress case.",
+      "limit": "A modeled four-occupant mission. No urban noise, operational approval or flight validation.",
+      "next": "Add time-resolved wind, diversion energy and turnaround constraints on one measured route.",
+      "field": "aerospace",
+      "links": {
+        "Report": "https://github.com/alvarovillalbaa/civilian-air-taxi/blob/5c47fa70ace5b2d132e08785e7b3279a19233eec/studies/AE-02/README.md",
+        "PR": "https://github.com/alvarovillalbaa/civilian-air-taxi/pull/3"
+      }
+    },
+    {
+      "id": "AE-11",
+      "title": "Rotorcraft and airborne hazards",
+      "value": "2 / 6",
+      "unit": "synthetic conditions meeting both targets",
+      "finding": "The study separates forecast lead time and false alerts from structural impact tolerance. The Hudson River investigation motivates both questions. Neither analysis establishes that this particular flight could have been saved.",
+      "limit": "Encounter samples are enriched. Reporting rates and synthetic scores cannot establish crash probabilities.",
+      "next": "Validate with exposure-matched benign periods and independent impact-tolerance evidence.",
+      "field": "aerospace",
+      "links": {
+        "Report": "https://github.com/alvarovillalbaa/airborne-hazards/blob/34504da3682a04b62b490dc02f2dd4f4339c1dab/studies/AE-11/README.md",
+        "PR": "https://github.com/alvarovillalbaa/airborne-hazards/pull/1"
+      }
+    },
+    {
+      "id": "AE-06",
+      "title": "Independent aircraft mass check",
+      "value": "4 / 26",
+      "unit": "distinct jet failures recovered by extra space",
+      "finding": "An extra 50% volume allowance recovered four distinct jet failures and zero of four shaft failures. Deduplicating shared reference geometries changed the jet denominator from 35 to 26.",
+      "limit": "An alternative implementation with shared physical assumptions. This is a supporting check.",
+      "next": "Charge larger tanks for structure and drag and repeat the mass closure.",
+      "field": "aerospace",
+      "links": {
+        "Report": "https://github.com/alvarovillalbaa/coupled-flight-validation/blob/a7ea89c659d46346426267dac6348cf392ab798e/studies/AE-06/README.md",
+        "PR": "https://github.com/alvarovillalbaa/coupled-flight-validation/pull/3"
+      }
+    }
+  ],
+  "chart": {
+    "title": "Nominal missions recovered out of 12 battery-electric cases",
+    "scale": 12,
+    "values": [
+      [
+        "Double usable Wh/kg",
+        4
+      ],
+      [
+        "Double drive kW/kg",
+        0
+      ]
+    ],
+    "note": "AE-03-E changes one parameter at a time. A lighter drive still lowers the battery threshold between grid points."
+  }
+}

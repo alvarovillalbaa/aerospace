@@ -1,0 +1,115 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aerospace · Field studies</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f7f6f0;color:#142d32;font:16px/1.53 system-ui,sans-serif}
+main{width:min(1180px,92%);margin:0 auto 5rem}header{padding:42px 0 25px;border-top:6px solid #142d32}
+h1,h2,h3,p{margin:0}h1{font:500 clamp(38px,6vw,78px)/1.07 Georgia,serif;letter-spacing:-.04em;margin:19px 0}
+h2{font-size:22px;line-height:1.23;letter-spacing:-.025em}h3{font-size:16px}
+.intro{max-width:760px;font-size:18px}small,.tag,summary,label,.count,button{font:600 12px/1.4 ui-monospace,monospace;letter-spacing:.06em;text-transform:uppercase}
+.top,.filters,nav,.foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px}
+a{color:#185367;text-underline-offset:.2em}a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid #286bcf;outline-offset:3px}
+nav{justify-content:flex-start;gap:6px}button,input{padding:11px 14px;border:1px solid #aeb8b6;border-radius:4px;background:transparent;color:inherit}
+input{max-width:100%;font-size:16px}button,summary{cursor:pointer}button[aria-pressed=true]{background:#142d32;border-color:#142d32;color:white}
+.filters{padding:18px 0;border-block:1px solid #b9c3c0}label{display:flex;align-items:center;gap:8px;max-width:100%}
+.count{display:block;margin:20px 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(345px,100%),1fr));gap:16px;align-items:start}
+article{--ink:#35566a;background:white;padding:22px;border:1px solid #dedfd9;border-top:4px solid var(--ink);border-radius:4px;overflow-wrap:anywhere}
+article[data-field=energy]{--ink:#94600d}article[data-field=mechanical]{--ink:#973c28}article[data-field=aerospace]{--ink:#006961}
+.tag{color:var(--ink);display:block;margin-bottom:12px}.num{font:500 36px/1.1 Georgia,serif;color:var(--ink);margin:22px 0 4px;letter-spacing:-.025em}
+.unit{display:block;color:#546465;font-size:14px;margin-bottom:14px}article p{font-size:15px}details{margin-top:16px;border-top:1px solid #e3e5e3;padding:14px 0 0}
+details p{margin:10px 0}summary{color:var(--ink)}.foot{justify-content:flex-start;font-size:14px;margin-top:18px}footer{margin-top:36px;border-top:1px solid #bcc6c2;padding-top:20px;font-size:14px}
+.chart{margin:22px 0 10px;padding:20px 22px;background:#e6eeea;border-radius:5px}.chart p{font-size:14px;margin-top:6px}
+.row{display:grid;grid-template-columns:minmax(100px,200px) 1fr 64px;gap:10px;align-items:center;font-size:14px;margin:9px 0}
+.track{background:#ceded9;height:12px}.bar{height:100%;background:#167368}.row b{text-align:right;font-variant-numeric:tabular-nums}
+[hidden]{display:none!important}@media(max-width:540px){article{padding:18px}.row{grid-template-columns:105px 1fr 46px}input{min-width:0;width:100%}header{padding-top:24px}}
+@media print{.filters,.count{display:none}article{break-inside:avoid}.grid{display:block}}
+</style><main><header>
+<div class="top"><small>Research / Field studies</small><small>01 &nbsp;·&nbsp; 14 Dec 2026</small></div>
+<h1>Aerospace</h1><p class="intro">Installation volume mattered for some jet missions. On shaft profiles, the mass budget remained binding. Aircraft geometry and usable pack energy deserve separate sensitivity tests.</p>
+<section class="chart"><h3>Nominal missions recovered out of 12 battery-electric cases</h3>
+<div class="row"><span>Double usable Wh/kg</span><div class="track"><div class="bar" style="width:33.333%"></div></div><b>4</b></div>
+<div class="row"><span>Double drive kW/kg</span><div class="track"><div class="bar" style="width:0.000%"></div></div><b>0</b></div>
+<p>AE-03-E changes one parameter at a time. A lighter drive still lowers the battery threshold between grid points.</p></section>
+</header><div class="filters"><nav aria-label="Filter records">
+<button id="expand" aria-pressed="false">Show limits</button></nav><label>Find <input type="search" placeholder="Topic or study ID"></label></div><span class="count" aria-live="polite"></span><section class="grid">
+<article data-field="aerospace">
+<span class="tag">aerospace &nbsp;/&nbsp; AE-03-H2</span><h2>Hydrogen installation limits</h2>
+<div class="num">0 / 4</div><span class="unit">failed shaft cases recovered by extra space</span>
+<p>A 50% volume allowance alone failed to restore the four combustion cases. Mass constraints still mattered. The commercial jet calculation reached a different conclusion on some routes.</p><details><summary>Limits and next test</summary>
+<p>Fixed installation assumptions omit the mass and drag of a larger envelope. Safety and airport infrastructure require separate evidence.</p><p><strong>Next test</strong> &nbsp;Compare certified tank-system masses, storage losses and payload on matched missions.</p></details><div class="foot">
+<a href="https://github.com/alvarovillalbaa/propulsion-architectures/blob/6861bfcd4b4949b99772607d78bbbdd710474b85/studies/AE-03-H2/README.md">Report</a>
+<a href="https://github.com/alvarovillalbaa/propulsion-architectures/pull/3">PR</a>
+</div></article>
+<article data-field="aerospace">
+<span class="tag">aerospace &nbsp;/&nbsp; AE-03-E</span><h2>Battery and drive mass</h2>
+<div class="num">4 / 12</div><span class="unit">missions recovered by doubling specific energy</span>
+<p>Doubling drive power per kilogram alone recovered zero missions at 250 Wh/kg. A finer threshold search still found benefits from lighter drives, especially on regional profiles.</p><details><summary>Limits and next test</summary>
+<p>The calculation uses assumed usable energy and installation mass limits.</p><p><strong>Next test</strong> &nbsp;Recheck the range boundary with reserve, pack cooling and aging tied to discharge power.</p></details><div class="foot">
+<a href="https://github.com/alvarovillalbaa/propulsion-architectures/blob/6861bfcd4b4949b99772607d78bbbdd710474b85/studies/AE-03-E/README.md">Report</a>
+<a href="https://github.com/alvarovillalbaa/propulsion-architectures/pull/3">PR</a>
+</div></article>
+<article data-field="aerospace">
+<span class="tag">aerospace &nbsp;/&nbsp; AE-09</span><h2>Aviation biofuel blends</h2>
+<div class="num">24.13%</div><span class="unit">modeled lifecycle reduction</span>
+<p>The finer search favored 29.18% used-cooking-oil HEFA by volume at equal delivered energy. The coarse ranking changed with blend resolution and can change again with price.</p><details><summary>Limits and next test</summary>
+<p>A constrained feedstock and cost scenario. No universal fuel winner or engine approval follows.</p><p><strong>Next test</strong> &nbsp;Test geographically matched supply, price and lifecycle uncertainty together.</p></details><div class="foot">
+<a href="https://github.com/alvarovillalbaa/aviation-biofuels/blob/bbd830f9afc035dc09ae32fe38e1458bf2017019/studies/AE-09/README.md">Report</a>
+<a href="https://github.com/alvarovillalbaa/aviation-biofuels/pull/1">PR</a>
+</div></article>
+<article data-field="aerospace">
+<span class="tag">aerospace &nbsp;/&nbsp; AE-10</span><h2>Commercial airframe choices</h2>
+<div class="num">11 / 12</div><span class="unit">blended-body comparisons clearing 5%</span>
+<p>The slender wing cleared the same energy threshold in four matched kerosene cases. Increasing installed mass eroded the blended advantage in the independent check.</p><details><summary>Limits and next test</summary>
+<p>Concept-level mass and drag assumptions omit airport fit, evacuation, full trim and certification.</p><p><strong>Next test</strong> &nbsp;Trade measured drag against installed structure and cabin constraints at fixed payload.</p></details><div class="foot">
+<a href="https://github.com/alvarovillalbaa/commercial-airframes/blob/c47209425d49dd44c84a8f72e86934035c895e1b/studies/AE-10/README.md">Report</a>
+<a href="https://github.com/alvarovillalbaa/commercial-airframes/pull/1">PR</a>
+</div></article>
+<article data-field="aerospace">
+<span class="tag">aerospace &nbsp;/&nbsp; AE-02</span><h2>Urban air taxi service</h2>
+<div class="num">18 / 45</div><span class="unit">stress-case service slots retained</span>
+<p>Choosing the larger worst-case energy margin retained three more slots than selecting for nominal energy alone. Every selected concept missed at least one stress case.</p><details><summary>Limits and next test</summary>
+<p>A modeled four-occupant mission. No urban noise, operational approval or flight validation.</p><p><strong>Next test</strong> &nbsp;Add time-resolved wind, diversion energy and turnaround constraints on one measured route.</p></details><div class="foot">
+<a href="https://github.com/alvarovillalbaa/civilian-air-taxi/blob/5c47fa70ace5b2d132e08785e7b3279a19233eec/studies/AE-02/README.md">Report</a>
+<a href="https://github.com/alvarovillalbaa/civilian-air-taxi/pull/3">PR</a>
+</div></article>
+<article data-field="aerospace">
+<span class="tag">aerospace &nbsp;/&nbsp; AE-11</span><h2>Rotorcraft and airborne hazards</h2>
+<div class="num">2 / 6</div><span class="unit">synthetic conditions meeting both targets</span>
+<p>The study separates forecast lead time and false alerts from structural impact tolerance. The Hudson River investigation motivates both questions. Neither analysis establishes that this particular flight could have been saved.</p><details><summary>Limits and next test</summary>
+<p>Encounter samples are enriched. Reporting rates and synthetic scores cannot establish crash probabilities.</p><p><strong>Next test</strong> &nbsp;Validate with exposure-matched benign periods and independent impact-tolerance evidence.</p></details><div class="foot">
+<a href="https://github.com/alvarovillalbaa/airborne-hazards/blob/34504da3682a04b62b490dc02f2dd4f4339c1dab/studies/AE-11/README.md">Report</a>
+<a href="https://github.com/alvarovillalbaa/airborne-hazards/pull/1">PR</a>
+</div></article>
+<article data-field="aerospace">
+<span class="tag">aerospace &nbsp;/&nbsp; AE-06</span><h2>Independent aircraft mass check</h2>
+<div class="num">4 / 26</div><span class="unit">distinct jet failures recovered by extra space</span>
+<p>An extra 50% volume allowance recovered four distinct jet failures and zero of four shaft failures. Deduplicating shared reference geometries changed the jet denominator from 35 to 26.</p><details><summary>Limits and next test</summary>
+<p>An alternative implementation with shared physical assumptions. This is a supporting check.</p><p><strong>Next test</strong> &nbsp;Charge larger tanks for structure and drag and repeat the mass closure.</p></details><div class="foot">
+<a href="https://github.com/alvarovillalbaa/coupled-flight-validation/blob/a7ea89c659d46346426267dac6348cf392ab798e/studies/AE-06/README.md">Report</a>
+<a href="https://github.com/alvarovillalbaa/coupled-flight-validation/pull/3">PR</a>
+</div></article>
+</section><footer>Model comparisons and evidence reviews • No physical qualification. Study links open the reviewed revisions. Private links require GitHub access.</footer></main>
+<script>
+const search=document.querySelector('input'), buttons=[...document.querySelectorAll('button[data-show]')];
+const cards=[...document.querySelectorAll('article')];
+let chosen='all';
+function filter(){
+  const words=search.value.toLowerCase().trim().split(/\s+/);
+  for(const card of cards){
+    card.hidden=(chosen!=='all' && card.dataset.field!==chosen)
+      || !words.every(term=>card.textContent.toLowerCase().includes(term));
+  }
+  for(const button of buttons)button.setAttribute('aria-pressed',String(button.dataset.show===chosen));
+  const shown=cards.filter(c=>!c.hidden).length;
+  document.querySelector('.count').textContent=shown ? shown+' of '+cards.length+' records' : 'No matches. Clear the search or change fields.';
+}
+for(const button of buttons)button.addEventListener('click',()=>{chosen=button.dataset.show;filter()});
+search.addEventListener('input',filter);
+const more=document.querySelector('#expand');
+more.addEventListener('click',()=>{
+  const open=more.getAttribute('aria-pressed')!=='true';
+  document.querySelectorAll('details').forEach(d=>d.open=open);
+  more.setAttribute('aria-pressed',String(open));
+  more.textContent=open?'Collapse all':'Show limits';
+});
+filter();
+</script></html>
