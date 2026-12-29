@@ -2,7 +2,7 @@
 
 **Which limits actually decide whether a mission can fly?** Installation volume mattered for some jet missions. On shaft profiles, the mass budget remained binding. Aircraft geometry and usable pack energy deserve separate sensitivity tests.
 
-[Read the findings](docs/findings.md) · [Results explorer](docs/index.html) · [Versioned sibling manifest](research-workspace.json)
+[Research questions](docs/research/mission-limits/README.md) · [References](REFERENCES.md) · [Read the findings](docs/findings.md) · [Results explorer](docs/index.html) · [Versioned sibling manifest](research-workspace.json)
 
 Open the HTML file locally for filtering and comparisons. The catalogue works offline. Linked reports on GitHub point to the reviewed commits.
 
